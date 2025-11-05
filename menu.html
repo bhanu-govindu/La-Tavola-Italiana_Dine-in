@@ -1,0 +1,103 @@
+<head>
+  <meta charset="UTF-8">
+  <title>Menu - La Tavola Italiana</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <nav>
+    <h1>La Tavola Italiana</h1>
+    <div class="nav-links">
+      <a href="index.html">About Us</a>
+      <a href="menu.html">Menu</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2>Our Menu</h2>
+
+    <h3>Salads</h3>
+    <div class="menu-item">
+      <img src="https://images.prismic.io/eataly-us/f161512d-57c9-4a70-b9bc-c3f951b9a456_insalata-caprese-main.jpg?auto=compress,format" alt="Insalata Caprese"/>
+      <div>
+        <h4>Insalata Caprese – ₹320</h4>
+        <p>Fresh slices of mozzarella, ripe tomatoes, and basil leaves, drizzled with extra virgin olive oil and a touch of balsamic glaze.</p>
+        <button onclick="addToCart('Insalata Caprese', 320)">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://wips.plug.it/cips/buonissimo.org/cms/2012/02/insalata-di-rucola-con-mele-e-parmigiano.jpg" alt="Insalata di Rucola e Parmigiano"/>
+      <div>
+        <h4>Insalata di Rucola e Parmigiano – ₹300</h4>
+        <p>Peppery arugula tossed with shaved Parmigiano-Reggiano, cherry tomatoes, and a light lemon vinaigrette.</p>
+        <button onclick="addToCart('Insalata di Rucola e Parmigiano', 300)">Add to Cart</button>
+      </div>
+    </div>
+
+    <h3>Pizza</h3>
+    <div class="menu-item">
+      <img src="https://ooni.com/cdn/shop/articles/20220211142347-margherita-9920_ba86be55-674e-4f35-8094-2067ab41a671.jpg?crop=center&height=800&v=1737104576&width=800" alt="Margherita"/>
+      <div>
+        <h4>Margherita – ₹600</h4>
+        <p>Classic Neapolitan-style pizza with San Marzano tomato sauce, fresh mozzarella, and basil leaves, finished with a drizzle of extra virgin olive oil.</p>
+        <button onclick="addToCart('Margherita', 600)">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://ooni.com/cdn/shop/articles/pepperoni-pizza_27477125-507f-4948-ac59-824ac0581df5.jpg?v=1737104605&width=2048" alt="Pepperoni"/>
+      <div>
+        <h4>Pepperoni – ₹700</h4>
+        <p>Stone-baked pizza topped with spicy Italian pepperoni, melted mozzarella, and a rich tomato base for a bold, savory flavor.</p>
+        <button onclick="addToCart('Pepperoni', 700)">Add to Cart</button>
+      </div>
+    </div>
+
+    <h3>Pasta</h3>
+    <div class="menu-item">
+      <img src="https://www.recipesfromitaly.com/wp-content/uploads/2021/04/authentic-carbonara-recipe-1x1-1200x1200-1.jpg" alt="Carbonara"/>
+      <div>
+        <h4>Carbonara – ₹550</h4>
+        <p>Traditional Roman dish with al dente spaghetti tossed in a creamy sauce made from eggs, Pecorino Romano cheese, guanciale, and freshly cracked black pepper.</p>
+        <button onclick="addToCart('Carbonara', 550)">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://theclevermeal.com/wp-content/uploads/2021/05/penne-with-pesto_03.jpg" alt="Pesto Penne"/>
+      <div>
+        <h4>Pesto Penne – ₹520</h4>
+        <p>Penne pasta coated in a fragrant Genovese basil pesto sauce, blended with pine nuts, Parmesan, and a hint of garlic, served with cherry tomatoes and a touch of cream.
+
+        </p>
+        <button onclick="addToCart('Pesto Penne', 520)">Add to Cart</button>
+      </div>
+    </div>
+
+    <h3>Desserts</h3>
+    <div class="menu-item">
+      <img src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2024/09/THUMB-VIDEO-2_rev1-56.jpeg" alt="Tiramisu"/>
+      <div>
+        <h4>Tiramisu – ₹350</h4>
+        <p>Layered dessert of espresso-soaked ladyfingers and velvety mascarpone cream, dusted with fine cocoa powder for a rich and indulgent finish.</p>
+        <button onclick="addToCart('Tiramisu', 350)">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://www.jocooks.com/wp-content/uploads/2024/02/panna-cotta-1-22.jpg" alt="Panna Cotta"/>
+      <div>
+        <h4>Panna Cotta – ₹320</h4>
+        <p>Silky smooth vanilla cream dessert delicately set and served with a topping of fresh berry coulis or caramel sauce.</p>
+        <button onclick="addToCart('Panna Cotta', 320)">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>&copy; 2025 La Tavola Italiana</footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
